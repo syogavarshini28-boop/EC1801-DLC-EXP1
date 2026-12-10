@@ -1,6 +1,8 @@
 # EC1801-DLC-EXP1
 ### EXPERIMENT 1 
 ### MINIMIZATION AND IMPLEMENTATION OF BOOLEAN FUNCTION
+## NAME: S.YOGAVARSHINI
+## REF NO: 26017818
 ## Aim
 To minimize and implement a Boolean function using logic gates and verify the functionality using Synopsys VCS and DVE.
 ## Software Required
